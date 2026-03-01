@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — IBT International Brands Trading</title>
+  <meta name="description" content="Contact IBT International Brands Trading. Offices in Warsaw (Poland) and Mannheim (Germany). Retail buyers, brand owners, press, and partners welcome." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAV ══ -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">IBT<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="brands.html" data-i18n="nav.brands">Brands</a></li>
+          <li><a href="for-retailers.html" data-i18n="footer.link.retailers">For Retailers</a></li>
+          <li><a href="for-brands.html" data-i18n="nav.forBrands">For Brands</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="news.html" data-i18n="nav.news">News</a></li>
+        </ul>
+        <div class="nav-right">
+          <div class="lang-switcher">
+            <button class="active">EN</button>
+            <button>PL</button>
+            <button>DE</button>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm" data-i18n="btn.workWithUs">Work with us</a>
+          <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ PAGE HERO ══ -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow" data-i18n="contact.hero.eyebrow">Get in touch</p>
+      <h1 data-i18n="contact.hero.h1">Let's talk business.</h1>
+      <p data-i18n="contact.hero.p">Tell us who you are and what you need. We'll route your message to the right person and respond within 2–3 business days.</p>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT SECTION ══ -->
+  <section class="section-cream section-pad">
+    <div class="container">
+      <div class="grid-col-2-sidebar" style="gap:64px; align-items:flex-start;">
+
+        <!-- Sidebar -->
+        <div>
+          <div class="offices-grid" style="grid-template-columns:1fr;">
+
+            <div class="office-card reveal">
+              <div class="office-flag">🇵🇱</div>
+              <div class="office-city">Warsaw</div>
+              <div class="office-role" data-i18n="footer.waw.role">Registered HQ</div>
+              <div class="office-details">
+                ul. Marszałkowska 142<br>
+                00-061 Warszawa, Poland<br><br>
+                <a href="tel:+48222086206">+48 222 086 206</a><br>
+                <a href="mailto:info@ib-trading.pl">info@ib-trading.pl</a>
+              </div>
+            </div>
+
+            <div class="office-card reveal">
+              <div class="office-flag">🇩🇪</div>
+              <div class="office-city">Mannheim</div>
+              <div class="office-role" data-i18n="footer.man.role">Operations HQ</div>
+              <div class="office-details">
+                Ifflandstraße 11<br>
+                68161 Mannheim<br>
+                Baden-Württemberg, Germany<br><br>
+                <a href="mailto:info@ib-trading.de">info@ib-trading.de</a>
+              </div>
+            </div>
+
+            <div style="background:var(--navy); border-radius:var(--radius-md); padding:28px;" class="reveal">
+              <div style="font-family:var(--font-display); font-size:14px; font-weight:700; color:rgba(255,255,255,0.5); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:16px;">Follow us</div>
+              <div style="display:flex; flex-direction:column; gap:10px;">
+                <a href="https://linkedin.com/company/ibt-international-brands-trading" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:10px; color:rgba(255,255,255,0.75); font-size:14px; font-weight:500; transition: color var(--transition);">
+                  <span style="font-size:20px;">💼</span> LinkedIn — IBT International Brands Trading
+                </a>
+                <a href="https://instagram.com/internationalbrandstrading" target="_blank" rel="noopener" style="display:flex; align-items:center; gap:10px; color:rgba(255,255,255,0.75); font-size:14px; font-weight:500;">
+                  <span style="font-size:20px;">📸</span> @internationalbrandstrading
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Multi-step form -->
+        <div class="reveal reveal-delay-1">
+          <!-- Step indicator -->
+          <div class="step-indicator" id="stepIndicator">
+            <div class="step-dot active" id="dot1">1</div>
+            <div class="step-line" id="line1"></div>
+            <div class="step-dot" id="dot2">2</div>
+            <div class="step-line" id="line2"></div>
+            <div class="step-dot" id="dot3">3</div>
+          </div>
+
+          <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+            <!-- ── Step 1: Who are you? ── -->
+            <div class="form-step active" id="step1">
+              <h3 style="color:var(--navy); margin-bottom:8px;" data-i18n="contact.step1.h3">Who are you?</h3>
+              <p style="color:var(--text-mid); font-size:15px; margin-bottom:28px;" data-i18n="contact.step1.p">Help us route your message to the right person at IBT.</p>
+
+              <div class="type-selector" id="typeSelector">
+                <button type="button" class="type-btn" data-type="retailer">
+                  <div class="type-icon">🏪</div>
+                  <span class="type-title" data-i18n="contact.type.retailer.title">Retail Buyer</span>
+                  <span class="type-desc" data-i18n="contact.type.retailer.desc">I'm a category manager or buyer at a retail chain looking to source international brands.</span>
+                </button>
+                <button type="button" class="type-btn" data-type="brand">
+                  <div class="type-icon">🌍</div>
+                  <span class="type-title" data-i18n="contact.type.brand.title">Brand Owner</span>
+                  <span class="type-desc" data-i18n="contact.type.brand.desc">I represent an international food brand looking for distribution in Poland, Germany, or the EU.</span>
+                </button>
+                <button type="button" class="type-btn" data-type="press">
+                  <div class="type-icon">📰</div>
+                  <span class="type-title" data-i18n="contact.type.press.title">Press / Media</span>
+                  <span class="type-desc" data-i18n="contact.type.press.desc">I'm a journalist or media professional with an editorial inquiry.</span>
+                </button>
+                <button type="button" class="type-btn" data-type="other">
+                  <div class="type-icon">💬</div>
+                  <span class="type-title" data-i18n="contact.type.other.title">Other</span>
+                  <span class="type-desc" data-i18n="contact.type.other.desc">Something else — partnerships, industry collaboration, general inquiry.</span>
+                </button>
+              </div>
+
+              <input type="hidden" name="inquiry_type" id="inquiryTypeInput" />
+              <p class="body-sm text-mid" id="step1error" style="color:red; display:none; margin-top:8px;">Please select your inquiry type to continue.</p>
+              <div class="form-actions">
+                <button type="button" class="btn btn-primary btn-lg" onclick="nextStep(1)">Continue →</button>
+              </div>
+            </div>
+
+            <!-- ── Step 2a: Retailer ── -->
+            <div class="form-step" id="step2-retailer">
+              <h3 style="color:var(--navy); margin-bottom:8px;" data-i18n="contact.step2r.h3">Tell us about your needs</h3>
+              <p style="color:var(--text-mid); font-size:15px; margin-bottom:28px;" data-i18n="contact.step2r.p">Our purchasing team (Paolo Pozlutko) will review your inquiry.</p>
+
+              <div class="form-group">
+                <label class="form-label" for="r-chain" data-i18n="form.label.chain">Your chain or company</label>
+                <input class="form-input" type="text" id="r-chain" name="chain_name" data-i18n-placeholder="form.ph.chain" placeholder="e.g. Żabka, Carrefour, regional chain..." />
+              </div>
+              <div class="form-group">
+                <label class="form-label" data-i18n="form.label.gap">Current assortment gap or what you're looking for</label>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+                  <label style="display:flex; align-items:center; gap:8px; font-size:14px; cursor:pointer; padding:10px 12px; border:1.5px solid rgba(0,0,0,0.1); border-radius:8px;"><input type="checkbox" name="r_cat_gummies" value="Gummies" style="accent-color:var(--amber);"> Gummies &amp; Candy</label>
+                  <label style="display:flex; align-items:center; gap:8px; font-size:14px; cursor:pointer; padding:10px 12px; border:1.5px solid rgba(0,0,0,0.1); border-radius:8px;"><input type="checkbox" name="r_cat_biscuits" value="Biscuits" style="accent-color:var(--amber);"> Biscuits &amp; Snacks</label>
+                  <label style="display:flex; align-items:center; gap:8px; font-size:14px; cursor:pointer; padding:10px 12px; border:1.5px solid rgba(0,0,0,0.1); border-radius:8px;"><input type="checkbox" name="r_cat_beverages" value="Beverages" style="accent-color:var(--amber);"> Beverages</label>
+                  <label style="display:flex; align-items:center; gap:8px; font-size:14px; cursor:pointer; padding:10px 12px; border:1.5px solid rgba(0,0,0,0.1); border-radius:8px;"><input type="checkbox" name="r_cat_spreads" value="Spreads" style="accent-color:var(--amber);"> Spreads</label>
+                  <label style="display:flex; align-items:center; gap:8px; font-size:14px; cursor:pointer; padding:10px 12px; border:1.5px solid rgba(0,0,0,0.1); border-radius:8px;"><input type="checkbox" name="r_cat_chips" value="Chips" style="accent-color:var(--amber);"> Chips &amp; Snacks</label>
+                  <label style="display:flex; align-items:center; gap:8px; font-size:14px; cursor:pointer; padding:10px 12px; border:1.5px solid rgba(0,0,0,0.1); border-radius:8px;"><input type="checkbox" name="r_cat_other" value="Other" style="accent-color:var(--amber);"> Other</label>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="r-gap" data-i18n="form.label.gap">Current assortment gap or what you're looking for</label>
+                <textarea class="form-textarea" id="r-gap" name="assortment_gap" placeholder="What products or brands are your customers asking for?"></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn btn-primary btn-lg" onclick="nextStep(2)">Continue →</button>
+                <span class="form-back" onclick="prevStep(2)">← Back</span>
+              </div>
+            </div>
+
+            <!-- ── Step 2b: Brand Owner ── -->
+            <div class="form-step" id="step2-brand">
+              <h3 style="color:var(--navy); margin-bottom:8px;" data-i18n="contact.step2b.h3">Tell us about your brand</h3>
+              <p style="color:var(--text-mid); font-size:15px; margin-bottom:28px;" data-i18n="contact.step2b.p">Jan Suess (Managing Director) or the commercial team will review your inquiry.</p>
+
+              <div class="form-group">
+                <label class="form-label" for="b-brand" data-i18n="form.label.brandName">Brand name</label>
+                <input class="form-input" type="text" id="b-brand" name="brand_name" placeholder="e.g. Jelly Belly, Pocky..." />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="b-category" data-i18n="form.label.category">Product category</label>
+                  <select class="form-select" id="b-category" name="brand_category">
+                    <option value="">Select category</option>
+                    <option>Gummies &amp; Candy</option>
+                    <option>Biscuits &amp; Snacks</option>
+                    <option>Beverages</option>
+                    <option>Spreads &amp; Chocolate</option>
+                    <option>Chips</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="b-origin" data-i18n="form.label.origin">Country of origin</label>
+                  <input class="form-input" type="text" id="b-origin" name="brand_origin" placeholder="e.g. USA, Japan, Spain" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="b-markets" data-i18n="form.label.markets">Target markets</label>
+                <select class="form-select" id="b-markets" name="target_markets">
+                  <option value="">Select primary target</option>
+                  <option>Poland only</option>
+                  <option>Poland + Germany</option>
+                  <option>Full EU coverage</option>
+                  <option>All IBT markets (PL/DE/UK/SG)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="b-volume" data-i18n="form.label.volume">Estimated annual volume</label>
+                <input class="form-input" type="text" id="b-volume" name="annual_volume" placeholder="e.g. 50,000 units/month or €500K/year" />
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn btn-primary btn-lg" onclick="nextStep(2)">Continue →</button>
+                <span class="form-back" onclick="prevStep(2)">← Back</span>
+              </div>
+            </div>
+
+            <!-- ── Step 2c: Press ── -->
+            <div class="form-step" id="step2-press">
+              <h3 style="color:var(--navy); margin-bottom:8px;" data-i18n="contact.step2p.h3">Press &amp; Media</h3>
+              <p style="color:var(--text-mid); font-size:15px; margin-bottom:28px;" data-i18n="contact.step2p.p">We're happy to speak with journalists covering food, retail, and international trade.</p>
+              <div class="form-group">
+                <label class="form-label" for="p-outlet" data-i18n="form.label.outlet">Publication or media outlet</label>
+                <input class="form-input" type="text" id="p-outlet" name="press_outlet" placeholder="e.g. Financial Times, Trade Magazine..." />
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="p-topic" data-i18n="form.label.topic">Topic or angle</label>
+                <textarea class="form-textarea" id="p-topic" name="press_topic" placeholder="What are you writing about? What information do you need?"></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn btn-primary btn-lg" onclick="nextStep(2)">Continue →</button>
+                <span class="form-back" onclick="prevStep(2)">← Back</span>
+              </div>
+            </div>
+
+            <!-- ── Step 2d: Other ── -->
+            <div class="form-step" id="step2-other">
+              <h3 style="color:var(--navy); margin-bottom:8px;" data-i18n="contact.step2o.h3">Tell us more</h3>
+              <p style="color:var(--text-mid); font-size:15px; margin-bottom:28px;" data-i18n="contact.step2o.p">We'll route your message to the right team member.</p>
+              <div class="form-group">
+                <label class="form-label" for="o-message" data-i18n="form.label.otherMessage">Your message</label>
+                <textarea class="form-textarea" id="o-message" name="other_message" placeholder="Tell us what you're looking for..." style="min-height:160px;"></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn btn-primary btn-lg" onclick="nextStep(2)">Continue →</button>
+                <span class="form-back" onclick="prevStep(2)">← Back</span>
+              </div>
+            </div>
+
+            <!-- ── Step 3: Contact details ── -->
+            <div class="form-step" id="step3">
+              <h3 style="color:var(--navy); margin-bottom:8px;" data-i18n="contact.step3.h3">Your contact details</h3>
+              <p style="color:var(--text-mid); font-size:15px; margin-bottom:28px;" data-i18n="contact.step3.p">Almost done. We'll get back to you within 2–3 business days.</p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="c-first" data-i18n="form.label.firstName">First name</label>
+                  <input class="form-input" type="text" id="c-first" name="first_name" data-i18n-placeholder="form.label.firstName" placeholder="First name" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="c-last" data-i18n="form.label.lastName">Last name</label>
+                  <input class="form-input" type="text" id="c-last" name="last_name" data-i18n-placeholder="form.label.lastName" placeholder="Last name" required />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="c-email" data-i18n="form.label.email">Email</label>
+                  <input class="form-input" type="email" id="c-email" name="email" data-i18n-placeholder="form.ph.email" placeholder="your@company.com" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="c-phone" data-i18n="form.label.phone">Phone</label>
+                  <input class="form-input" type="tel" id="c-phone" name="phone" placeholder="+48 or +49..." />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="c-company" data-i18n="form.label.company">Company</label>
+                <input class="form-input" type="text" id="c-company" name="company" data-i18n-placeholder="form.ph.company" placeholder="Your company name" />
+              </div>
+
+              <input type="hidden" name="_subject" id="formSubject" value="New Inquiry — IBT Website" />
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-lg" style="min-width:200px; justify-content:center;" data-i18n="btn.sendMessage">Send message →</button>
+                <span class="form-back" onclick="prevStep(3)">← Back</span>
+              </div>
+              <p style="font-size:12px; color:var(--text-light); margin-top:12px;" data-i18n="contact.privacy">By submitting this form you agree to IBT contacting you about your inquiry. Your data is never sold or shared.</p>
+            </div>
+
+            <!-- ── Success state ── -->
+            <div class="form-step" id="step-success" style="text-align:center; padding:48px 0;">
+              <div style="font-size:64px; margin-bottom:20px;">✅</div>
+              <h3 style="color:var(--navy); margin-bottom:12px;" data-i18n="contact.success.h3">Message sent!</h3>
+              <p style="color:var(--text-mid); max-width:400px; margin:0 auto 32px;" data-i18n="contact.success.p">We've received your inquiry and will respond within 2–3 business days. In the meantime, feel free to browse our brand catalog.</p>
+              <a href="brands.html" class="btn btn-primary btn-lg btn-arrow" data-i18n="btn.browseBrands">Browse our brands</a>
+            </div>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">IBT<span>.</span></div>
+          <p data-i18n="footer.tagline">IBT International Brands Trading — authorized distributor of premium international confectionery, snacks, and beverages in Poland and across Central Europe since 2015.</p>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.navigate">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="brands.html" data-i18n="footer.link.catalog">Brand Catalog</a></li>
+            <li><a href="for-retailers.html" data-i18n="footer.link.retailers">For Retailers</a></li>
+            <li><a href="for-brands.html" data-i18n="footer.link.brands">For Brand Owners</a></li>
+            <li><a href="about.html" data-i18n="footer.link.about">About IBT</a></li>
+            <li><a href="news.html" data-i18n="footer.link.news">News &amp; Launches</a></li>
+            <li><a href="contact.html" data-i18n="footer.link.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.waw.title">Warsaw, PL</div>
+          <div class="footer-address">
+            <strong data-i18n="footer.waw.role">Registered HQ</strong>
+            ul. Marszałkowska 142<br>
+            00-061 Warszawa, Poland<br>
+            <a href="tel:+48222086206">+48 222 086 206</a><br>
+            <a href="mailto:info@ib-trading.pl">info@ib-trading.pl</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.man.title">Mannheim, DE</div>
+          <div class="footer-address">
+            <strong data-i18n="footer.man.role">Operations HQ</strong>
+            Ifflandstraße 11<br>
+            68161 Mannheim<br>
+            Baden-Württemberg, Germany<br>
+            <a href="mailto:info@ib-trading.de">info@ib-trading.de</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 IBT International Brands Trading Sp. z o.o. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/company/ibt-international-brands-trading" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://instagram.com/internationalbrandstrading" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>

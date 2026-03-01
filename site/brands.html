@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand Catalog — IBT International Brands Trading</title>
+  <meta name="description" content="Browse IBT's full catalog of international confectionery, snack, and beverage brands available for distribution in Poland. Jelly Belly, Nocilla, Calypso, Mulino Bianco, Tokimeki, Pladis and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAV ══ -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">IBT<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="brands.html" class="active" data-i18n="nav.brands">Brands</a></li>
+          <li><a href="for-retailers.html" data-i18n="nav.forRetailers">For Retailers</a></li>
+          <li><a href="for-brands.html" data-i18n="nav.forBrands">For Brands</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="news.html" data-i18n="nav.news">News</a></li>
+        </ul>
+        <div class="nav-right">
+          <div class="lang-switcher">
+            <button class="active">EN</button>
+            <button>PL</button>
+            <button>DE</button>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm" data-i18n="btn.workWithUs">Work with us</a>
+          <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ PAGE HERO ══ -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow" data-i18n="brands.hero.eyebrow">Our distribution portfolio</p>
+      <h1 data-i18n="brands.hero.h1">International brands.<br>Polish shelves.</h1>
+      <p data-i18n="brands.hero.p">IBT holds authorized distribution mandates for 11 global brands across confectionery, snacks, and beverages. Browse the full portfolio and inquire about any brand.</p>
+    </div>
+  </section>
+
+  <!-- ══ FILTER BAR ══ -->
+  <div class="filter-section" id="filterSection">
+    <div class="container">
+      <div class="filter-groups">
+        <div class="filter-group">
+          <div class="filter-group-label" data-i18n="brands.filter.origin">Origin</div>
+          <div class="filter-chips" data-filter-group="origin">
+            <button class="filter-chip active" data-value="all" data-i18n="brands.filter.all">All origins</button>
+            <button class="filter-chip" data-value="usa" data-i18n="brands.filter.usa">🇺🇸 USA</button>
+            <button class="filter-chip" data-value="asia" data-i18n="brands.filter.asia">🌏 Asia</button>
+            <button class="filter-chip" data-value="europe" data-i18n="brands.filter.europe">🇪🇺 Europe</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <div class="filter-group-label" data-i18n="brands.filter.category">Category</div>
+          <div class="filter-chips" data-filter-group="category">
+            <button class="filter-chip active" data-value="all" data-i18n="brands.filter.allCat">All categories</button>
+            <button class="filter-chip" data-value="gummies" data-i18n="brands.filter.gummies">Gummies &amp; Candy</button>
+            <button class="filter-chip" data-value="biscuits" data-i18n="brands.filter.biscuits">Biscuits &amp; Snacks</button>
+            <button class="filter-chip" data-value="beverages" data-i18n="brands.filter.beverages">Beverages</button>
+            <button class="filter-chip" data-value="spreads" data-i18n="brands.filter.spreads">Spreads</button>
+            <button class="filter-chip" data-value="chips" data-i18n="brands.filter.chips">Chips</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <div class="filter-group-label" data-i18n="brands.filter.retail">Retail availability</div>
+          <div class="filter-chips" data-filter-group="retail">
+            <button class="filter-chip active" data-value="all" data-i18n="brands.filter.allRetail">All</button>
+            <button class="filter-chip" data-value="biedronka">Biedronka</button>
+            <button class="filter-chip" data-value="rossmann">Rossmann</button>
+            <button class="filter-chip" data-value="lidl">Lidl</button>
+            <button class="filter-chip" data-value="netto">Netto</button>
+            <button class="filter-chip" data-value="new" data-i18n="brands.filter.newListing">Available for new listings</button>
+          </div>
+        </div>
+      </div>
+      <p class="filter-results-count"><span data-i18n="brands.filter.showing">Showing</span> <strong id="brandCount">11</strong> <span data-i18n="brands.showing">brands</span></p>
+    </div>
+  </div>
+
+  <!-- ══ BRANDS GRID ══ -->
+  <section class="section-cream section-pad">
+    <div class="container">
+      <div class="brands-grid" id="brandsGrid">
+
+        <!-- Jelly Belly -->
+        <div class="brand-card-light reveal"
+             data-origin="usa"
+             data-category="gummies"
+             data-retail="biedronka zabka">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Gummies &amp; Candy</span>
+              <span class="badge badge-retail">🇺🇸 USA</span>
+            </div>
+            <span style="font-size:28px;" title="USA">🇺🇸</span>
+          </div>
+          <div class="brand-name">Jelly Belly</div>
+          <div class="brand-desc">The world's most iconic gourmet jelly bean brand. Available in 50+ flavors, Jelly Belly is immediately recognizable to consumers across age groups. IBT is the authorized distributor for the Polish market.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Biedronka · Żabka · and more</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">In Biedronka</span>
+            <span class="badge badge-retail">In Żabka</span>
+          </div>
+          <a href="contact.html?brand=jelly-belly" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Pladis -->
+        <div class="brand-card-light reveal reveal-delay-1"
+             data-origin="europe"
+             data-category="biscuits"
+             data-retail="multiple">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Biscuits &amp; Snacks</span>
+              <span class="badge badge-retail">🇬🇧 UK / 🇹🇷 Turkey</span>
+            </div>
+            <span style="font-size:28px;" title="UK">🇬🇧</span>
+          </div>
+          <div class="brand-name">Pladis — McVitie's, Ülker, Godiva</div>
+          <div class="brand-desc">Pladis is one of the world's largest confectionery groups with $2B+ in revenue, owning McVitie's digestives, Ülker chocolate biscuits, and Godiva chocolates. IBT holds their Polish distribution mandate.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Multiple major chains</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">Multiple chains</span>
+          </div>
+          <a href="contact.html?brand=pladis" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Nocilla -->
+        <div class="brand-card-light reveal reveal-delay-2"
+             data-origin="europe"
+             data-category="spreads"
+             data-retail="biedronka">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Spreads &amp; Chocolate</span>
+              <span class="badge badge-retail">🇪🇸 Spain</span>
+            </div>
+            <span style="font-size:28px;" title="Spain">🇪🇸</span>
+          </div>
+          <div class="brand-name">Nocilla</div>
+          <div class="brand-desc">Spain's iconic hazelnut chocolate spread — a beloved household staple across Southern Europe. IBT is the official distributor for Poland, with Nocilla now stocked across all Biedronka locations.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Biedronka (3,200 stores nationwide)</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">In Biedronka</span>
+          </div>
+          <a href="contact.html?brand=nocilla" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Calypso Lemonade -->
+        <div class="brand-card-light reveal reveal-delay-3"
+             data-origin="usa"
+             data-category="beverages"
+             data-retail="multiple">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Beverages</span>
+              <span class="badge badge-retail">🇺🇸 USA</span>
+            </div>
+            <span style="font-size:28px;" title="USA">🇺🇸</span>
+          </div>
+          <div class="brand-name">Calypso Lemonade</div>
+          <div class="brand-desc">America's premium bottled lemonade in bold tropical and fruit flavors. With strong consumer appeal across all demographics, Calypso is IBT's flagship beverage brand in Poland.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Multiple chains across Poland</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">Multiple chains</span>
+          </div>
+          <a href="contact.html?brand=calypso" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Mulino Bianco -->
+        <div class="brand-card-light reveal reveal-delay-1"
+             data-origin="europe"
+             data-category="biscuits"
+             data-retail="biedronka lidl">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Biscuits &amp; Snacks</span>
+              <span class="badge badge-retail">🇮🇹 Italy</span>
+            </div>
+            <span style="font-size:28px;" title="Italy">🇮🇹</span>
+          </div>
+          <div class="brand-name">Mulino Bianco (Barilla)</div>
+          <div class="brand-desc">Italy's most loved biscuit brand, part of the Barilla Group. Mulino Bianco's Baiocchi, Macine, and Tarallucci range bring authentic Italian flavors to Polish consumers.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Biedronka · Lidl Polska</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">In Biedronka</span>
+            <span class="badge badge-retail">In Lidl</span>
+          </div>
+          <a href="contact.html?brand=mulino-bianco" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Tokimeki -->
+        <div class="brand-card-light reveal reveal-delay-2"
+             data-origin="asia"
+             data-category="gummies"
+             data-retail="rossmann">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Asian Snacks</span>
+              <span class="badge badge-retail">🇯🇵 Japan</span>
+            </div>
+            <span style="font-size:28px;" title="Japan">🇯🇵</span>
+          </div>
+          <div class="brand-name">Tokimeki Mini Mochi</div>
+          <div class="brand-desc">The viral Japanese mochi gummy that took TikTok by storm. IBT identified this trend early and brought Tokimeki to Rossmann's full Polish network before it became mainstream — a signature IBT move.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Rossmann Polska (1,500 stores)</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">In Rossmann</span>
+          </div>
+          <a href="contact.html?brand=tokimeki" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Oreo Special Flavors -->
+        <div class="brand-card-light reveal reveal-delay-3"
+             data-origin="usa"
+             data-category="biscuits"
+             data-retail="netto">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Cookies &amp; Biscuits</span>
+              <span class="badge badge-retail">🇺🇸 USA</span>
+            </div>
+            <span style="font-size:28px;" title="USA">🇺🇸</span>
+          </div>
+          <div class="brand-name">Oreo — Special Flavors</div>
+          <div class="brand-desc">IBT distributes exclusive US-market Oreo flavors not available through standard FMCG channels. Current listing: Oreo Peanut Butter &amp; Chocolate and Oreo Strawberry — both at Netto Polska.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Netto Polska (400 stores)</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">In Netto</span>
+          </div>
+          <a href="contact.html?brand=oreo" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Cokoc -->
+        <div class="brand-card-light reveal reveal-delay-1"
+             data-origin="asia"
+             data-category="gummies"
+             data-retail="carrefour">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Gummies &amp; Candy</span>
+              <span class="badge badge-retail">🌏 Asia</span>
+            </div>
+            <span style="font-size:28px;" title="Asia">🌏</span>
+          </div>
+          <div class="brand-name">Cokoc</div>
+          <div class="brand-desc">A trending Asian confectionery brand bringing bold gummy textures and flavors to European consumers. Now listed at Carrefour hypermarkets across Poland through IBT's distribution.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Carrefour Poland</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">In Carrefour</span>
+          </div>
+          <a href="contact.html?brand=cokoc" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Flamencas Chips -->
+        <div class="brand-card-light reveal reveal-delay-2"
+             data-origin="europe"
+             data-category="chips"
+             data-retail="new">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Chips &amp; Snacks</span>
+              <span class="badge badge-retail">🇪🇸 Spain</span>
+            </div>
+            <span style="font-size:28px;" title="Spain">🇪🇸</span>
+          </div>
+          <div class="brand-name">Flamencas Chips</div>
+          <div class="brand-desc">Premium Spanish potato chips with authentic Iberian flavors. Flamencas brings a southern European snacking tradition to the Polish market — currently available for new retail listings.</div>
+          <div class="retail-list"><strong data-i18n="brands.status">Status:</strong> Available for new retail listings</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge" style="background: rgba(15,27,45,0.07); color: var(--navy);" data-i18n="brands.newListing">✦ New listing available</span>
+          </div>
+          <a href="contact.html?brand=flamencas" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Lago -->
+        <div class="brand-card-light reveal reveal-delay-3"
+             data-origin="europe"
+             data-category="gummies"
+             data-retail="multiple">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Confectionery</span>
+              <span class="badge badge-retail">🇪🇺 Europe</span>
+            </div>
+            <span style="font-size:28px;" title="Europe">🇪🇺</span>
+          </div>
+          <div class="brand-name">Lago</div>
+          <div class="brand-desc">A well-established European confectionery brand with a diverse product range across gummies, chocolate, and seasonal treats. Distributed through multiple Polish retail chains via IBT.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Multiple chains</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">Multiple chains</span>
+          </div>
+          <a href="contact.html?brand=lago" class="brand-cta-link" data-i18n="brands.cta.inquire">Inquire about this brand</a>
+        </div>
+
+        <!-- Asian Confectionery Assortment -->
+        <div class="brand-card-light reveal reveal-delay-1"
+             data-origin="asia"
+             data-category="gummies"
+             data-retail="auchan">
+          <div style="display:flex; align-items:flex-start; justify-content:space-between; margin-bottom:12px;">
+            <div class="brand-badges">
+              <span class="badge badge-category">Asian Confectionery</span>
+              <span class="badge badge-retail">🌏 Asia (various)</span>
+            </div>
+            <span style="font-size:28px;" title="Asia">🌏</span>
+          </div>
+          <div class="brand-name">Asian Confectionery Assortment</div>
+          <div class="brand-desc">A curated selection of trending Asian confectionery brands sourced from Korea, Japan, and Southeast Asia. IBT supplied Auchan's "Asian Week" campaign with a full assortment of trend-forward products.</div>
+          <div class="retail-list"><strong data-i18n="brands.availableAt">Available at:</strong> Auchan (seasonal campaigns)</div>
+          <div class="brand-badges" style="margin-bottom: 16px;">
+            <span class="badge badge-retail">In Auchan</span>
+          </div>
+          <a href="contact.html?brand=asian-assortment" class="brand-cta-link" data-i18n="brands.cta.inquireRange">Inquire about this range</a>
+        </div>
+
+      </div>
+
+      <!-- No results message -->
+      <div id="noResults" style="display:none; text-align:center; padding: 80px 0;">
+        <p class="h3 text-mid mb-16" data-i18n="brands.noResults.h3">No brands match your filters.</p>
+        <p class="text-mid" data-i18n="brands.noResults.p">Try a different filter combination, or <a href="contact.html" style="color:var(--amber-dark); font-weight:600;">contact us</a> to ask about a specific brand or product category.</p>
+      </div>
+
+      <!-- Inquiry CTA -->
+      <div style="margin-top: 80px; background: var(--navy); border-radius: 20px; padding: 56px 48px; display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;" class="reveal">
+        <div>
+          <p class="eyebrow" style="color: rgba(255,255,255,0.45); margin-bottom: 12px;" data-i18n="brands.cta.block.eyebrow">Don't see what you need?</p>
+          <h3 style="color: var(--white); margin-bottom: 10px;" data-i18n="brands.cta.block.h3">We source new brands every quarter.</h3>
+          <p style="color: rgba(255,255,255,0.6); max-width: 480px;" data-i18n="brands.cta.block.p">If you're a retailer looking for a specific product category, or a brand owner wanting to discuss distribution — we want to hear from you.</p>
+        </div>
+        <div style="flex-shrink:0;">
+          <a href="contact.html" class="btn btn-primary btn-lg btn-arrow" data-i18n="btn.getInTouch">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">IBT<span>.</span></div>
+          <p data-i18n="footer.tagline">IBT International Brands Trading — authorized distributor of premium international confectionery, snacks, and beverages in Poland and across Central Europe since 2015.</p>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.navigate">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="brands.html" data-i18n="footer.link.catalog">Brand Catalog</a></li>
+            <li><a href="for-retailers.html" data-i18n="footer.link.retailers">For Retailers</a></li>
+            <li><a href="for-brands.html" data-i18n="footer.link.brands">For Brand Owners</a></li>
+            <li><a href="about.html" data-i18n="footer.link.about">About IBT</a></li>
+            <li><a href="news.html" data-i18n="footer.link.news">News &amp; Launches</a></li>
+            <li><a href="contact.html" data-i18n="footer.link.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.waw.title">Warsaw, PL</div>
+          <div class="footer-address">
+            <strong data-i18n="footer.waw.role">Registered HQ</strong>
+            ul. Marszałkowska 142<br>
+            00-061 Warszawa, Poland<br>
+            <a href="tel:+48222086206">+48 222 086 206</a><br>
+            <a href="mailto:info@ib-trading.pl">info@ib-trading.pl</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.man.title">Mannheim, DE</div>
+          <div class="footer-address">
+            <strong data-i18n="footer.man.role">Operations HQ</strong>
+            Ifflandstraße 11<br>
+            68161 Mannheim<br>
+            Baden-Württemberg, Germany<br>
+            <a href="mailto:info@ib-trading.de">info@ib-trading.de</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 IBT International Brands Trading Sp. z o.o. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/company/ibt-international-brands-trading" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://instagram.com/internationalbrandstrading" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>

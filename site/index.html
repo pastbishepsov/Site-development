@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IBT International Brands Trading — Distributor of Global FMCG Brands in Poland</title>
+  <meta name="description" content="IBT International Brands Trading is an authorized distributor of premium international confectionery, snacks, and beverages across 17,000+ retail locations in Poland. Jelly Belly, Pladis, Nocilla, and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVIGATION ══ -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">IBT<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="brands.html" data-i18n="nav.brands">Brands</a></li>
+          <li><a href="for-retailers.html" data-i18n="nav.forRetailers">For Retailers</a></li>
+          <li><a href="for-brands.html" data-i18n="nav.forBrands">For Brands</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="news.html" data-i18n="nav.news">News</a></li>
+        </ul>
+        <div class="nav-right">
+          <div class="lang-switcher">
+            <button class="active">EN</button>
+            <button>PL</button>
+            <button>DE</button>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm" data-i18n="nav.cta">Work with us</a>
+          <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <p class="eyebrow hero-eyebrow" data-i18n="index.eyebrow">Poland's international food distributor</p>
+        <div class="display hero-number" id="heroCounter" data-target="17000" aria-label="17,000 plus">
+          <span id="counterValue">0</span><span>+</span>
+        </div>
+        <p class="hero-unit" data-i18n="index.hero.unit">retail locations across Poland</p>
+        <p class="hero-subtitle" data-i18n="index.hero.sub">One partner. All major chains. Authorized distributor for Jelly Belly, Pladis, Nocilla, and 8 more global brands.</p>
+        <div class="hero-ctas">
+          <a href="for-brands.html" class="btn btn-primary btn-lg btn-arrow" data-i18n="index.hero.cta1">For Brand Owners</a>
+          <a href="for-retailers.html" class="btn btn-ghost btn-lg" data-i18n="index.hero.cta2">For Retailers</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">Scroll</div>
+  </section>
+
+  <!-- ══ RETAIL TICKER ══ -->
+  <div class="ticker-section" aria-label="Our retail partners">
+    <div class="ticker-track" id="tickerTrack">
+      <!-- duplicated for infinite scroll -->
+      <div class="ticker-item"><div class="ticker-dot"></div><span class="ticker-chain-name">Biedronka</span><span class="ticker-count">3,200 stores</span></div>
+      <div class="ticker-item"><div class="ticker-dot"></div><span class="ticker-chain-name">Żabka</span><span class="ticker-count">10,000 stores</span></div>
+      <div class="ticker-item"><div class="ticker-dot"></div><span class="ticker-chain-name">Rossmann</span><span class="ticker-count">1,500 stores</span></div>
+      <div class="ticker-item"><div class="ticker-dot"></div><span class="ticker-chain-name">Lidl Polska</span><span class="ticker-count">800 stores</span></div>
+      <div class="ticker-item"><div class="ticker-dot"></div><span class="ticker-chain-name">Carrefour</span><span class="ticker-count">900 stores</span></div>
+      <div class="ticker-item"><div class="ticker-dot"></div><span class="ticker-chain-name">Netto</span><span class="ticker-count">400 stores</span></div>
+      <div class="ticker-item"><div class="ticker-dot"></div><span class="ticker-chain-name">Auchan</span><span class="ticker-count">80 stores</span></div>
+      <div class="ticker-item"><div class="ticker-dot"></div><span class="ticker-chain-name">Dealz</span><span class="ticker-count">100 stores</span></div>
+      <!-- duplicate set -->
+      <div class="ticker-item" aria-hidden="true"><div class="ticker-dot"></div><span class="ticker-chain-name">Biedronka</span><span class="ticker-count">3,200 stores</span></div>
+      <div class="ticker-item" aria-hidden="true"><div class="ticker-dot"></div><span class="ticker-chain-name">Żabka</span><span class="ticker-count">10,000 stores</span></div>
+      <div class="ticker-item" aria-hidden="true"><div class="ticker-dot"></div><span class="ticker-chain-name">Rossmann</span><span class="ticker-count">1,500 stores</span></div>
+      <div class="ticker-item" aria-hidden="true"><div class="ticker-dot"></div><span class="ticker-chain-name">Lidl Polska</span><span class="ticker-count">800 stores</span></div>
+      <div class="ticker-item" aria-hidden="true"><div class="ticker-dot"></div><span class="ticker-chain-name">Carrefour</span><span class="ticker-count">900 stores</span></div>
+      <div class="ticker-item" aria-hidden="true"><div class="ticker-dot"></div><span class="ticker-chain-name">Netto</span><span class="ticker-count">400 stores</span></div>
+      <div class="ticker-item" aria-hidden="true"><div class="ticker-dot"></div><span class="ticker-chain-name">Auchan</span><span class="ticker-count">80 stores</span></div>
+      <div class="ticker-item" aria-hidden="true"><div class="ticker-dot"></div><span class="ticker-chain-name">Dealz</span><span class="ticker-count">100 stores</span></div>
+    </div>
+  </div>
+
+  <!-- ══ RETAIL CHAIN GRID ══ -->
+  <section class="section-cream section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow mb-12" data-i18n="index.retail.eyebrow">Distribution network</p>
+        <h2 data-i18n="index.retail.h2">Active in every major Polish chain — simultaneously</h2>
+        <p class="mt-16" data-i18n="index.retail.p">We hold active trading relationships with all eight of Poland's leading retail chains. For brand owners, this means your product can reach the entire Polish market through a single distribution partner.</p>
+      </div>
+      <div class="retail-grid">
+        <div class="retailer-card reveal reveal-delay-1">
+          <div class="chain-emoji">🟡</div>
+          <div class="chain-name">Biedronka</div>
+          <div class="chain-count" data-target="3200" data-suffix=" stores">0</div>
+          <div class="chain-stores">stores in Poland</div>
+        </div>
+        <div class="retailer-card reveal reveal-delay-2">
+          <div class="chain-emoji">🟢</div>
+          <div class="chain-name">Żabka</div>
+          <div class="chain-count" data-target="10000" data-suffix=" stores">0</div>
+          <div class="chain-stores">convenience stores</div>
+        </div>
+        <div class="retailer-card reveal reveal-delay-3">
+          <div class="chain-emoji">🔴</div>
+          <div class="chain-name">Rossmann</div>
+          <div class="chain-count" data-target="1500" data-suffix=" stores">0</div>
+          <div class="chain-stores">drugstore locations</div>
+        </div>
+        <div class="retailer-card reveal reveal-delay-4">
+          <div class="chain-emoji">🔵</div>
+          <div class="chain-name">Lidl Polska</div>
+          <div class="chain-count" data-target="800" data-suffix=" stores">0</div>
+          <div class="chain-stores">discount stores</div>
+        </div>
+        <div class="retailer-card reveal reveal-delay-1">
+          <div class="chain-emoji">🔷</div>
+          <div class="chain-name">Carrefour</div>
+          <div class="chain-count" data-target="900" data-suffix=" stores">0</div>
+          <div class="chain-stores">supermarkets</div>
+        </div>
+        <div class="retailer-card reveal reveal-delay-2">
+          <div class="chain-emoji">🟠</div>
+          <div class="chain-name">Netto</div>
+          <div class="chain-count" data-target="400" data-suffix=" stores">0</div>
+          <div class="chain-stores">discount stores</div>
+        </div>
+        <div class="retailer-card reveal reveal-delay-3">
+          <div class="chain-emoji">🟩</div>
+          <div class="chain-name">Auchan</div>
+          <div class="chain-count" data-target="80" data-suffix=" stores">0</div>
+          <div class="chain-stores">hypermarkets</div>
+        </div>
+        <div class="retailer-card reveal reveal-delay-4">
+          <div class="chain-emoji">🟣</div>
+          <div class="chain-name">Dealz</div>
+          <div class="chain-count" data-target="100" data-suffix=" stores">0</div>
+          <div class="chain-stores">variety stores</div>
+        </div>
+      </div>
+      <p class="text-center mt-32 text-mid reveal">
+        <strong style="font-family: var(--font-display); font-size: 18px; color: var(--navy);">17,000+</strong> <span data-i18n="index.retail.total">total retail locations in our active distribution network</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ══ BRAND PORTFOLIO PREVIEW ══ -->
+  <section class="section-navy section-pad">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow" style="color: rgba(255,255,255,0.45); margin-bottom: 12px;" data-i18n="index.brands.eyebrow">Brand portfolio</p>
+        <h2 style="color: var(--white);" data-i18n="index.brands.h2">What we bring to Polish shelves</h2>
+        <p class="mt-16" style="color: rgba(255,255,255,0.55);" data-i18n="index.brands.p">IBT holds authorized distribution mandates — not spot-buying relationships — for 11 international brands across confectionery, snacks, and beverages.</p>
+      </div>
+      <div class="brand-grid">
+        <div class="brand-card reveal reveal-delay-1">
+          <div class="brand-card-top">
+            <div>
+              <div class="badge badge-category mb-8">Gummies &amp; Candy</div>
+              <h4>Jelly Belly</h4>
+            </div>
+            <div class="brand-flag" title="USA">🇺🇸</div>
+          </div>
+          <p>The world's most iconic gourmet jelly bean. IBT is the authorized distributor for Poland.</p>
+          <div class="brand-card-footer">
+            <span class="retail-at">Biedronka · Żabka · and more</span>
+            <a href="brands.html">View brand →</a>
+          </div>
+        </div>
+        <div class="brand-card reveal reveal-delay-2">
+          <div class="brand-card-top">
+            <div>
+              <div class="badge badge-category mb-8">Biscuits &amp; Snacks</div>
+              <h4>Pladis / McVitie's</h4>
+            </div>
+            <div class="brand-flag" title="UK">🇬🇧</div>
+          </div>
+          <p>A $2B+ global confectionery group owning McVitie's, Ülker, and Godiva. IBT is their Polish distribution partner.</p>
+          <div class="brand-card-footer">
+            <span class="retail-at">Multiple major chains</span>
+            <a href="brands.html">View brand →</a>
+          </div>
+        </div>
+        <div class="brand-card reveal reveal-delay-3">
+          <div class="brand-card-top">
+            <div>
+              <div class="badge badge-category mb-8">Spreads</div>
+              <h4>Nocilla</h4>
+            </div>
+            <div class="brand-flag" title="Spain">🇪🇸</div>
+          </div>
+          <p>Spain's beloved hazelnut chocolate spread — now officially on Biedronka shelves nationwide through IBT.</p>
+          <div class="brand-card-footer">
+            <span class="retail-at">Biedronka (3,200 stores)</span>
+            <a href="brands.html">View brand →</a>
+          </div>
+        </div>
+        <div class="brand-card reveal reveal-delay-1">
+          <div class="brand-card-top">
+            <div>
+              <div class="badge badge-category mb-8">Beverages</div>
+              <h4>Calypso Lemonade</h4>
+            </div>
+            <div class="brand-flag" title="USA">🇺🇸</div>
+          </div>
+          <p>America's favorite premium lemonade in bold tropical flavors. Authorized IBT distribution across Poland.</p>
+          <div class="brand-card-footer">
+            <span class="retail-at">Multiple chains</span>
+            <a href="brands.html">View brand →</a>
+          </div>
+        </div>
+        <div class="brand-card reveal reveal-delay-2">
+          <div class="brand-card-top">
+            <div>
+              <div class="badge badge-category mb-8">Biscuits</div>
+              <h4>Mulino Bianco</h4>
+            </div>
+            <div class="brand-flag" title="Italy">🇮🇹</div>
+          </div>
+          <p>Italy's most beloved biscuit brand by Barilla Group. IBT brings Baiocchi, Macine, and more to Polish consumers.</p>
+          <div class="brand-card-footer">
+            <span class="retail-at">Biedronka · Lidl</span>
+            <a href="brands.html">View brand →</a>
+          </div>
+        </div>
+        <div class="brand-card reveal reveal-delay-3">
+          <div class="brand-card-top">
+            <div>
+              <div class="badge badge-category mb-8">Asian Snacks</div>
+              <h4>Tokimeki Mini Mochi</h4>
+            </div>
+            <div class="brand-flag" title="Japan">🇯🇵</div>
+          </div>
+          <p>The TikTok-trending Japanese mochi gummy that IBT brought to Rossmann before it went mainstream in Poland.</p>
+          <div class="brand-card-footer">
+            <span class="retail-at">Rossmann (1,500 stores)</span>
+            <a href="brands.html">View brand →</a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-48 reveal">
+        <a href="brands.html" class="btn btn-primary btn-lg btn-arrow" data-i18n="btn.viewCatalog">View full catalog — 11 brands</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SPLIT CTA — PATTERN BREAKER ══ -->
+  <div class="split-cta">
+    <div class="split-panel split-panel-navy">
+      <p class="eyebrow" data-i18n="index.split.retailer.eyebrow">For retail buyers</p>
+      <h2 data-i18n="index.split.retailer.h2">Proven brands.<br>Reliable supply.<br>Fast launch.</h2>
+      <p data-i18n="index.split.retailer.p">You need brands your customers already know and want. We bring them, stock them, and support the listing — from day one. We work simultaneously with all major Polish chains.</p>
+      <div>
+        <a href="for-retailers.html" class="btn btn-primary btn-arrow" data-i18n="btn.iAmRetailer">I'm a retailer</a>
+      </div>
+      <div class="split-bg-number" aria-hidden="true">8</div>
+    </div>
+    <div class="split-panel split-panel-amber">
+      <p class="eyebrow" data-i18n="index.split.brand.eyebrow">For brand owners</p>
+      <h2 data-i18n="index.split.brand.h2">Your brand.<br>Poland's shelves.<br>6 months.</h2>
+      <p data-i18n="index.split.brand.p">We take your brand from signed mandate to retail shelf in as little as three to six months — with relationships across all 8 major Polish chains, already in place.</p>
+      <div>
+        <a href="for-brands.html" class="btn btn-secondary btn-arrow" data-i18n="btn.iOwnBrand">I own a brand</a>
+      </div>
+      <div class="split-bg-number" aria-hidden="true">17K</div>
+    </div>
+  </div>
+
+  <!-- ══ KEY NUMBERS ══ -->
+  <div class="stats-grid">
+    <div class="stat-cell">
+      <div class="stat-number text-navy" data-target="2015" data-format="year">0</div>
+      <div class="stat-label" data-i18n="index.stats.founded">Year founded</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-number text-navy" data-target="37" data-suffix=" people">0</div>
+      <div class="stat-label" data-i18n="index.stats.people">Team members</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-number text-navy" data-target="35" data-suffix="M PLN">0</div>
+      <div class="stat-label" data-i18n="index.stats.revenue">Annual revenue</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-number text-navy" data-target="5" data-suffix=" markets">0</div>
+      <div class="stat-label" data-i18n="index.stats.markets">Countries active</div>
+    </div>
+  </div>
+
+  <!-- ══ MARKET SIGNAL BANNER ══ -->
+  <div class="signal-banner section-navy">
+    <div class="container">
+      <div class="signal-inner">
+        <p class="signal-quote" data-i18n="index.signal.quote">Polish confectionery &amp; snacks market grew <em>+12% by value</em> in 2022. We identified that trajectory in 2015.</p>
+        <div class="signal-badges">
+          <div class="signal-badge">🏛️ ESMA Member</div>
+          <div class="signal-badge">🌍 ISM Cologne 2024</div>
+          <div class="signal-badge">✅ 0.08% insolvency risk</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══ RECENT LAUNCHES ══ -->
+  <section class="section-cream section-pad">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow mb-12" data-i18n="index.launches.eyebrow">Latest arrivals</p>
+        <h2 class="reveal" data-i18n="index.launches.h2">From our shelves — recently launched</h2>
+        <p class="mt-16 reveal" data-i18n="index.launches.p">New brands and products reach Polish consumers every month. These are our most recent shelf launches.</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-card reveal reveal-delay-1">
+          <span class="news-card-tag">🇺🇸 USA · Cookies</span>
+          <h4>Oreo Peanut Butter &amp; Chocolate — now at Netto</h4>
+          <p>Two of Oreo's boldest US-exclusive flavors launched across Netto Polska's 400 discount stores — a first for the Polish market.</p>
+          <div class="news-card-footer">
+            <span class="news-card-date">2024</span>
+            <a href="news.html" class="news-card-link">Read more →</a>
+          </div>
+        </div>
+        <div class="news-card reveal reveal-delay-2">
+          <span class="news-card-tag">🇯🇵 Japan · Asian Snacks</span>
+          <h4>Tokimeki Mini Mochi debuts at Rossmann Polska</h4>
+          <p>IBT was first to market with the viral Japanese mochi gummy — now stocked across Rossmann's full Polish store network of 1,500 locations.</p>
+          <div class="news-card-footer">
+            <span class="news-card-date">2024</span>
+            <a href="news.html" class="news-card-link">Read more →</a>
+          </div>
+        </div>
+        <div class="news-card reveal reveal-delay-3">
+          <span class="news-card-tag">🌏 Asia · Gummies</span>
+          <h4>Cokoc Gummies — new listing at Carrefour</h4>
+          <p>IBT's latest Asian confectionery addition lands at Carrefour hypermarkets — bringing the trending gummy category to a new retail partner.</p>
+          <div class="news-card-footer">
+            <span class="news-card-date">2024</span>
+            <a href="news.html" class="news-card-link">Read more →</a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-40 reveal">
+        <a href="news.html" class="btn btn-ghost-dark btn-arrow" data-i18n="btn.seeAllLaunches">See all launches</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CTA STRIP ══ -->
+  <section class="section-navy section-pad-sm">
+    <div class="container text-center">
+      <h2 style="color: var(--white); margin-bottom: 16px;" class="reveal" data-i18n="index.cta.h2">Ready to work together?</h2>
+      <p style="color: rgba(255,255,255,0.6); max-width: 480px; margin: 0 auto 32px;" class="reveal" data-i18n="index.cta.p">Whether you're a retail buyer sourcing new brands or a food company looking to enter Poland — let's start the conversation.</p>
+      <div class="reveal" style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+        <a href="contact.html" class="btn btn-primary btn-lg btn-arrow" data-i18n="btn.startConversation">Start a conversation</a>
+        <a href="brands.html" class="btn btn-ghost btn-lg" data-i18n="btn.browseBrands">Browse our brands</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">IBT<span>.</span></div>
+          <p data-i18n="footer.tagline">IBT International Brands Trading — authorized distributor of premium international confectionery, snacks, and beverages in Poland and across Central Europe since 2015.</p>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.navigate">Navigate</div>
+          <ul class="footer-links">
+            <li><a href="brands.html" data-i18n="footer.link.catalog">Brand Catalog</a></li>
+            <li><a href="for-retailers.html" data-i18n="footer.link.retailers">For Retailers</a></li>
+            <li><a href="for-brands.html" data-i18n="footer.link.brands">For Brand Owners</a></li>
+            <li><a href="about.html" data-i18n="footer.link.about">About IBT</a></li>
+            <li><a href="news.html" data-i18n="footer.link.news">News &amp; Launches</a></li>
+            <li><a href="contact.html" data-i18n="footer.link.contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.waw.title">Warsaw, PL</div>
+          <div class="footer-address">
+            <strong data-i18n="footer.waw.role">Registered HQ</strong>
+            ul. Marszałkowska 142<br>
+            00-061 Warszawa, Poland<br>
+            <a href="tel:+48222086206">+48 222 086 206</a><br>
+            <a href="mailto:info@ib-trading.pl">info@ib-trading.pl</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title" data-i18n="footer.man.title">Mannheim, DE</div>
+          <div class="footer-address">
+            <strong data-i18n="footer.man.role">Operations HQ</strong>
+            Ifflandstraße 11<br>
+            68161 Mannheim<br>
+            Baden-Württemberg, Germany<br>
+            <a href="mailto:info@ib-trading.de">info@ib-trading.de</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2026 IBT International Brands Trading Sp. z o.o. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/company/ibt-international-brands-trading" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://instagram.com/internationalbrandstrading" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="animations.js"></script>
+</body>
+</html>
